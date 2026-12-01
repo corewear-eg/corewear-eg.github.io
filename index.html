@@ -75,11 +75,16 @@ footer{display:flex;flex-direction:column;align-items:center;gap:10px}
 .ty{display:flex;gap:18px;align-items:center}.tya{font-family:"Arial Black",Arial;font-size:56px;line-height:1}.ty p{color:#6b6b73;font-size:14px;margin:4px 0 0}
 .vo{font-size:20px;font-weight:800;margin-top:18px}
 @media(max-width:700px){.hero{grid-template-columns:1fr;padding-top:26px}.hero h1{font-size:32px}.hero-art{order:-1}}
-.hero>*{min-width:0}.hero-art{overflow:hidden}.hero-art svg{width:32%!important;height:auto!important;max-width:150px}
+.hero>*{min-width:0}.hero-art{overflow:hidden}
 .hero-in p{max-width:100%}
 svg,img{pointer-events:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-user-drag:none}
 .im,.hero-art{cursor:default;-webkit-tap-highlight-color:transparent}
 
+
+.p .im{height:auto;aspect-ratio:4/5;overflow:hidden;padding:0;background:#161616}
+.p .im img{width:100%;height:100%;object-fit:cover;display:block}
+.th{display:flex;gap:6px;margin-top:8px;overflow-x:auto}.th button{flex:0 0 52px;padding:0;border:2px solid transparent;border-radius:6px;overflow:hidden;background:none;cursor:pointer;opacity:.7}.th button.on{border-color:#161616;opacity:1}.th img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.hero-art{display:grid!important;grid-template-columns:repeat(3,1fr);gap:8px;padding:10px;align-items:stretch}.hero-art img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block}
 .hidden{display:none}.cartp{margin-top:20px}
 .fl{display:none}
 </style></head><body>
@@ -88,27 +93,30 @@ svg,img{pointer-events:none;-webkit-user-select:none;user-select:none;-webkit-to
 <section class="hero"><div class="hero-in"><div class="eyebrow">CORE WEAR · هدوم رجالي</div><h1>أساسيات بتلبسها كل يوم.</h1><p>هودي وبنطلون وبولو بقصّة نضيفة وألوان هادية. من غير زحمة ولا شعارات كبيرة.</p><a class="cta" href="#products">شوف المنتجات</a></div><div class="hero-art" id="art"></div></section>
 <main class="w"><section class="cartp hidden" id="cp"><h3><span>السلة</span><button type="button" class="x" id="cx">×</button></h3><div id="ci"></div><div class="tot"><span>الإجمالي</span><span id="ct">0 جنيه</span></div><a class="go dis" id="go" target="_blank" rel="noreferrer">اطلب على واتساب</a><p class="note">الشحن والدفع بنأكدهم معاك على واتساب.</p></section>
 <div class="sec" id="products"><h2>المتاح دلوقتي</h2><span>3 قطع</span></div><div class="grid" id="grid"></div>
-<p class="note">محتاج مقاس أو لون تاني؟ ابعتلنا على واتساب وهنضيفه للدفعة الجاية. صور المنتجات الحقيقية هتتضاف أول ما القطع توصل.</p>
+<p class="note">محتاج مقاس أو لون تاني؟ ابعتلنا على واتساب وهنضيفه للدفعة الجاية.</p>
 <div class="sec"><h2>الطلب في 3 خطوات</h2></div><ol class="steps"><li><b>1</b><span>اختار القطعة واللون والمقاس وضيفها للسلة.</span></li><li><b>2</b><span>دوس "اطلب على واتساب" والرسالة بتتجهز لوحدها.</span></li><li><b>3</b><span>بنأكد معاك العنوان والشحن والدفع، وبعدين الأوردر يتجهز.</span></li></ol>
 <div class="sec"><h2>المقاسات المتاحة</h2></div><table class="tbl"><tbody><tr><th>المنتج</th><th>اللون</th><th>المقاس</th></tr><tr><td>هودي</td><td>أسود</td><td>M ، L</td></tr><tr><td>بنطلون</td><td>أسود</td><td>L</td></tr><tr><td>بنطلون</td><td>رمادي غامق</td><td>L</td></tr><tr><td>بولو</td><td>رمادي غامق</td><td>XL</td></tr></tbody></table>
 <div class="tag"><svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="10" fill="none" stroke="#f3f0e9" stroke-width="2"/><path d="M32 17.5A10.5 10.5 0 1 0 32 30.5" fill="none" stroke="#f3f0e9" stroke-width="4" stroke-linecap="square"/><path d="M30 24h6" stroke="#b9a785" stroke-width="4"/></svg><p>Core Wear براند هدوم رجالي من الدلتا. الهدف بسيط: لبس نضيف بسعر عادل، وخدمة بترد عليك في وقتها.</p></div></main>
 <footer><span class="cw-logo" style="color:#f3f0e9"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="10" fill="none" stroke="#f3f0e9" stroke-width="2"/><path d="M32 17.5A10.5 10.5 0 1 0 32 30.5" fill="none" stroke="#f3f0e9" stroke-width="4" stroke-linecap="square"/><path d="M30 24h6" stroke="#b9a785" stroke-width="4"/></svg><span class="cw-wm"><b>CORE</b><i>WEAR</i></span></span><p>للطلبات على واتساب: 01062659560</p></footer>
 <script>
-var NUM="201062659560",COL={black:["#161616","أسود"],grey:["#4a4a4f","رمادي غامق"]};
-var SH={hoodie:'<path d="M36 14c4 8 24 8 28 0l16 8 12 54-14 3-4-26v42H30V53l-4 26-14-3 12-54z" fill="C"/><path d="M38 14c3 14 21 14 24 0" fill="none" stroke="#fff4" stroke-width="2.5"/><path d="M42 58h16v12H42z" fill="#fff1"/>',pants:'<path d="M32 8h36l6 84H56L50 38l-6 54H26z" fill="C"/><path d="M32 14h36" stroke="#fff3" stroke-width="2"/>',polo:'<path d="M32 14l18 6 18-6 18 14-10 10-6-4v46H30V38l-6 4-10-10z" fill="C"/><path d="M44 14l6 14 6-14" fill="none" stroke="#fff4" stroke-width="2"/>'};
-function g(k,c,h){return '<svg viewBox="0 0 100 100" style="height:'+h+'px;width:'+h+'px">'+SH[k].replace(/C/g,c)+'</svg>';}
-var P=[{id:"hoodie",n:"هودي أوفر سايز",d:"قصة واسعة ومريحة للشتا",pr:660,v:{black:["M","L"]}},{id:"pants",n:"بنطلون",d:"ساده وبيمشي مع أي حاجة",pr:635,v:{black:["L"],grey:["L"]}},{id:"polo",n:"بولو شتوي",d:"بياقة، لبس كاجوال شيك",pr:635,v:{grey:["XL"]}}];
-var sel={},cart=[];P.forEach(function(p){var c=Object.keys(p.v)[0];sel[p.id]={c:c,s:p.v[c][0]};});
-document.getElementById("art").innerHTML=g("hoodie","#161616",170)+g("pants","#4a4a4f",150)+g("polo","#4a4a4f",130);
+var NUM="201062659560";
+var CN={black:["#161616","أسود"],dgrey:["#4a5a60","رمادي غامق"],lgrey:["#b8b8b8","رمادي فاتح"],grey:["#8a8d91","رمادي"],bd:["#5a2b3a","بوردو"],white:["#f3f0e9","أبيض"],green:["#1f5c4d","أخضر"],blue:["#9aa5b4","رمادي أزرق"]};
+var IM={"pi": "63-pi", "hb1": "83-hb1", "hs": "90-hs", "hs2": "91-hs2", "hb2": "94-hb2", "hb3": "95-hb3", "hg": "96-hg", "hs3": "100-hs3", "pk": "102-pk", "pk3": "104-pk3", "hg2": "106-hg2", "hw": "108-hw", "pk4": "111-pk4", "pb": "114-pb", "ps": "117-ps", "ps3": "119-ps3", "ps5": "121-ps5", "hk": "124-hk", "pr2": "127-pr2", "pw": "128-pw", "ps4": "131-ps4", "pk2": "133-pk2", "ps2": "136-ps2", "pl": "139-pl", "pw2": "144-pw2", "hg3": "149-hg3", "pn": "151-pn", "pn2": "160-pn2", "pr": "163-pr", "pm": "165-pm", "pl2": "166-pl2"};function U(x){return "img/"+IM[x]+".jpg";}function I(a){return a.map(U);}
+var P=[
+{id:"hoodie",n:"هودي أوفر سايز",d:"قصة واسعة ومريحة للشتا",pr:660,v:{black:{s:["M","L"],i:I(["hk"])},green:{i:I(["hb1","hb2","hb3"])},bd:{i:I(["hg","hg2","hg3"])},grey:{i:I(["hs","hs2"])},white:{i:I(["hw"])}}},
+{id:"polo",n:"بولو شتوي",d:"بياقة، لبس كاجوال شيك",pr:635,v:{black:{i:I(["pk","pk2","pk3","pk4"])},grey:{s:["XL"],i:I(["pr","pr2"])},bd:{i:I(["pb"])},white:{i:I(["pw","pw2"])}}},
+{id:"pants",n:"بنطلون",d:"ساده وبيمشي مع أي حاجة",pr:635,v:{black:{s:["L"],i:I(["pn","pn2"])},dgrey:{s:["L"],i:I(["ps","ps2","ps3","ps4","ps5"])},lgrey:{i:I(["pl","pl2","hs3"])},bd:{i:I(["pm"])},blue:{i:I(["pi"])}}}];
+var sel={},cart=[];P.forEach(function(p){var c=Object.keys(p.v)[0];sel[p.id]={c:c,s:(p.v[c].s||[""])[0],k:0};});
+document.getElementById("art").innerHTML=["hb1","pk","pl"].map(function(x){return '<img src="'+U(x)+'" alt="">';}).join("");
 function $(i){return document.getElementById(i);}
-function draw(){$("grid").innerHTML=P.map(function(p){var s=sel[p.id],cs=Object.keys(p.v);
-return '<div class="p"><span class="badge">دفعة أولى</span><div class="im">'+g(p.id,COL[s.c][0],200)+'</div><h3>'+p.n+'</h3><div class="pd">'+p.d+'</div><div class="price">'+p.pr+' جنيه</div><div class="sw">'+cs.map(function(c){return '<button type="button" class="'+(c===s.c?'on':'')+'" style="background:'+COL[c][0]+'" aria-label="'+COL[c][1]+'" data-a="c" data-p="'+p.id+'" data-v="'+c+'"></button>';}).join("")+'</div><div class="stock">'+COL[s.c][1]+'</div><div class="sz">'+p.v[s.c].map(function(z){return '<button type="button" class="'+(z===s.s?'on':'')+'" data-a="s" data-p="'+p.id+'" data-v="'+z+'">'+z+'</button>';}).join("")+'</div><button type="button" class="add" data-a="add" data-p="'+p.id+'">أضف إلى السلة</button></div>';}).join("");}
+function draw(){$("grid").innerHTML=P.map(function(p){var s=sel[p.id],cs=Object.keys(p.v),V=p.v[s.c],sz=V.s;
+return '<div class="p"><span class="badge">دفعة أولى</span><div class="im"><img src="'+V.i[s.k]+'" alt="'+p.n+' '+CN[s.c][1]+'"></div>'+(V.i.length>1?'<div class="th">'+V.i.map(function(u,j){return '<button type="button" class="'+(j===s.k?'on':'')+'" data-a="k" data-p="'+p.id+'" data-v="'+j+'" aria-label="صورة '+(j+1)+'"><img src="'+u+'" alt=""></button>';}).join("")+'</div>':'')+'<h3>'+p.n+'</h3><div class="pd">'+p.d+'</div><div class="price">'+p.pr+' جنيه</div><div class="sw">'+cs.map(function(c){return '<button type="button" class="'+(c===s.c?'on':'')+'" style="background:'+CN[c][0]+'" aria-label="'+CN[c][1]+'" data-a="c" data-p="'+p.id+'" data-v="'+c+'"></button>';}).join("")+'</div><div class="stock">'+CN[s.c][1]+'</div>'+(sz?'<div class="sz">'+sz.map(function(z){return '<button type="button" class="'+(z===s.s?'on':'')+'" data-a="s" data-p="'+p.id+'" data-v="'+z+'">'+z+'</button>';}).join("")+'</div>':'<div class="stock">المقاس بنأكده معاك على واتساب</div>')+'<button type="button" class="add" data-a="add" data-p="'+p.id+'">أضف إلى السلة</button></div>';}).join("");}
 function cartUI(){var t=cart.reduce(function(a,x){return a+x.pr;},0);$("cc").textContent=cart.length;$("cc").className=cart.length?"":"hidden";
-$("ci").innerHTML=cart.length?cart.map(function(x,i){return '<div class="it"><span>'+x.n+' · '+x.c+' · '+x.s+'<br><b>'+x.pr+' جنيه</b></span><button type="button" data-a="rm" data-v="'+i+'">×</button></div>';}).join(""):'<p class="note">السلة فاضية.</p>';
-$("ct").textContent=t+" جنيه";var go=$("go");if(cart.length){var m="عايز أطلب من Core Wear:\n"+cart.map(function(x){return "- "+x.n+" ("+x.c+"، مقاس "+x.s+") "+x.pr+" جنيه";}).join("\n")+"\nالإجمالي: "+t+" جنيه (من غير الشحن)";go.href="https://wa.me/"+NUM+"?text="+encodeURIComponent(m);go.className="go";}else{go.removeAttribute("href");go.className="go dis";}}
+$("ci").innerHTML=cart.length?cart.map(function(x,i){return '<div class="it"><span>'+x.n+' · '+x.c+(x.s?' · '+x.s:'')+'<br><b>'+x.pr+' جنيه</b></span><button type="button" data-a="rm" data-v="'+i+'">×</button></div>';}).join(""):'<p class="note">السلة فاضية.</p>';
+$("ct").textContent=t+" جنيه";var go=$("go");if(cart.length){var m="عايز أطلب من Core Wear:\n"+cart.map(function(x){return "- "+x.n+" ("+x.c+(x.s?"، مقاس "+x.s:"")+") "+x.pr+" جنيه";}).join("\n")+"\nالإجمالي: "+t+" جنيه (من غير الشحن)";go.href="https://wa.me/"+NUM+"?text="+encodeURIComponent(m);go.className="go";}else{go.removeAttribute("href");go.className="go dis";}}
 document.addEventListener("click",function(e){var b=e.target.closest("[data-a]");if(!b)return;var a=b.dataset.a,p=P.filter(function(x){return x.id===b.dataset.p;})[0];
-if(a==="c"){sel[p.id]={c:b.dataset.v,s:p.v[b.dataset.v][0]};draw();}else if(a==="s"){sel[p.id].s=b.dataset.v;draw();}
-else if(a==="add"){var s=sel[p.id];cart.push({n:p.n,c:COL[s.c][1],s:s.s,pr:p.pr});cartUI();$("cp").className="cartp";}
+if(a==="c"){sel[p.id]={c:b.dataset.v,s:(p.v[b.dataset.v].s||[""])[0],k:0};draw();}else if(a==="k"){sel[p.id].k=+b.dataset.v;draw();}else if(a==="s"){sel[p.id].s=b.dataset.v;draw();}
+else if(a==="add"){var s=sel[p.id];cart.push({n:p.n,c:CN[s.c][1],s:s.s,pr:p.pr});cartUI();$("cp").className="cartp";}
 else if(a==="rm"){cart.splice(+b.dataset.v,1);cartUI();}});
 $("cb").onclick=function(){$("cp").classList.toggle("hidden");};$("cx").onclick=function(){$("cp").className="cartp hidden";};
 draw();cartUI();
